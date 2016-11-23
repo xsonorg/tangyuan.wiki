@@ -4,7 +4,7 @@
 
 ### 第一篇 快速入门
 
-[1. 一个完整的示例](###)
+[1. 一个完整的示例](https://github.com/xsonorg/tangyuan/wiki/%E7%AC%AC%E4%B8%80%E7%AF%87-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)
 
 ### 第二篇 使用教程
 
